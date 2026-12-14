@@ -32,11 +32,11 @@
 
 ###
 
-<p align="left">I'm Md Tasrif Khan. Graduated from BRAC University as a CSE undergrad.<br><br>- 🔭 I’m working on developing sector.<br>- ⚡ In my free time I usually like to play, workout, watch movies etc.</p>
+<p align="left">I'm Md Tasrif Khan. Graduated from BRAC University as a CSE undergrad.<br><br>- I’m working on developing sector.<br>- In my free time I usually like to play, workout, watch movies etc.</p>
 
 ###
 
-<h3 align="left">🛠 Language and tools</h3>
+<h3 align="left">Language and tools</h3>
 
 ###
 
